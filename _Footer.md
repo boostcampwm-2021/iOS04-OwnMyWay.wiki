@@ -1,3 +1,3 @@
 | <img src="https://cdn4.iconfinder.com/data/icons/logos-3/504/Swift-2-512.png" width=15px> S004_강현준 | <img src="https://cdn4.iconfinder.com/data/icons/logos-3/504/Swift-2-512.png" width=15px> S012_김우재 | <img src="https://cdn4.iconfinder.com/data/icons/logos-3/504/Swift-2-512.png" width=15px> S033_유한준 | <img src="https://cdn4.iconfinder.com/data/icons/logos-3/504/Swift-2-512.png" width=15px> S047_이청수 |
-|-|-|-|-|
+|:-:|:-:|:-:|:-:|
 | [@mandeuk26](https://github.com/mandeuk26) | [@kimwj9792](https://github.com/kimwj9792)   | [@hj56775](https://github.com/hj56775)       | [@bestowing](https://github.com/bestowing)   |
