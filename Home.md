@@ -5,4 +5,6 @@
 
 ### 개발환경
 - Mac: Xcode 13, MacOS 12.x Monterey
+
+### 실행환경
 - target: iOS 13+
