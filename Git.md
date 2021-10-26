@@ -16,7 +16,7 @@
 - refactor: 구조 재조정
 - fix: 버그 수정
 - chore: 빌드, 릴리즈, 설정 등의 변경
-- style: 코드 컨벤션에 관련된 변경
+- style: 코드 컨벤션에 관련된 변경 (SwiftLint와 관련된 변경)
 - docs: 문서 변경
 - design: UI 변경
 ```
