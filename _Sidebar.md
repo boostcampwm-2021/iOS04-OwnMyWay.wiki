@@ -7,6 +7,8 @@
 - [코드 컨벤션](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/코드-컨벤션)
 
 ### 프로젝트
+
+- [아키텍쳐](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/아키텍쳐)
 - [BackLog](https://www.icloud.com/numbers/0ZqRTNRfTxQ_CEnG_31Xh9G6w)
 - [기획서](https://www.icloud.com/keynote/0Xp6Zgu0dUOcHy3AG3g7U7EFw)
 - [커뮤니케이션 다이어그램](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/Communication-Diagram)
