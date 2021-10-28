@@ -9,10 +9,5 @@
 ### 실행환경
 - target: iOS 13+
 
-### 프로젝트 
-- 구조: MVVM + C
-
-![](https://i.imgur.com/LGJnOgC.png)
-
-- 의존성 관리 툴: Swift Package Manager
-    - 사용 라이브러리 : Swiftlint, Alamofire(미확정), Kingfisher(미확정)
+### 의존성 관리 툴: Swift Package Manager
+- 사용 라이브러리 : Swiftlint, Alamofire(미확정), Kingfisher(미확정)
