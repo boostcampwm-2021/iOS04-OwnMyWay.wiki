@@ -15,6 +15,7 @@
 <summary> 1주차 </summary>
     
 - [10/27](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/10월-27일-(수)-스크럼)
+- [10/28](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/10월-28일-(목)-스크럼)
 
 </details>
 
