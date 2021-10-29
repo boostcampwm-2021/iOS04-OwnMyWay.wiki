@@ -20,6 +20,7 @@
     
 - [10/27](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/10월-27일-(수)-스크럼)
 - [10/28](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/10월-28일-(목)-스크럼)
+- [10/29](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/10%EC%9B%94-29%EC%9D%BC-(%EA%B8%88)-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 </details>
 
