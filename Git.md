@@ -25,5 +25,6 @@
 ```
 - 월요일에 한주의 MileStone을 정하고 작성
 - Task단위로 Issue를 미리 작성하고 Assignee & Milestone 설정
-- Issue의 기능을 개발 완료하면 PR 템플릿 형식에 맞춰 PR을 보냄
+- Issue의 기능을 개발 완료하면 commit message에 작성하여 close (ex. git commit —allow-empty -m “close #3”)
+- Story 단위로 PR을 보내고 자동으로 Issue close
 ```
