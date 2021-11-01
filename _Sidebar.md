@@ -32,7 +32,7 @@
 <details>
 <summary> 1주차 </summary>
 
-- [10.25 아이디어 브레인스토밍](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/10.25-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [10.25 아이디어 브레인스토밍](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/10월-25일-(월)-회의록)
 - [10.28 오프라인 미팅](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/10월-28일-(목)-회의록)
 
 </details>
