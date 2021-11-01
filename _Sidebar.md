@@ -45,4 +45,4 @@
 </details>
 
 ### 멘토링
-- [10.28](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/10%EC%9B%94-28%EC%9D%BC-%EB%A9%98%ED%86%A0%EB%A7%81)
+- [10.28 멘토링](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/10월-28일-(목)-멘토링)
