@@ -18,9 +18,9 @@
 <details>
 <summary> 1주차 </summary>
     
-- [10/27](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/10월-27일-(수)-스크럼)
-- [10/28](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/10월-28일-(목)-스크럼)
-- [10/29](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/10%EC%9B%94-29%EC%9D%BC-(%EA%B8%88)-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [10.27 스크럼](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/10월-27일-(수)-스크럼)
+- [10.28 스크럼](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/10월-28일-(목)-스크럼)
+- [10.29 스크럼](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/10%EC%9B%94-29%EC%9D%BC-(%EA%B8%88)-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 </details>
 
@@ -29,8 +29,20 @@
 
 ### 회의록
 
+<details>
+<summary> 1주차 </summary>
+
 - [10.25 아이디어 브레인스토밍](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/10.25-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [10.28 오프라인 미팅](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/10.28-회의록)
+
+</details>
+
+<details>
+<summary> 2주차 </summary>
+
+- [11.1 스프린트 회의](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/2주차-스프린트-계획-회의)
+
+</details>
 
 ### 멘토링
 - [10.28](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/10%EC%9B%94-28%EC%9D%BC-%EB%A9%98%ED%86%A0%EB%A7%81)
