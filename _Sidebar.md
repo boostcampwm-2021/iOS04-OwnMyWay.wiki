@@ -54,3 +54,4 @@
 
 ### 멘토링
 - [10.28 멘토링](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/10월-28일-(목)-멘토링)
+- [11.03 멘토링](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/11월-3일-(수)-멘토링)
