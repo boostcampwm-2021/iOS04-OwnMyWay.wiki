@@ -33,6 +33,13 @@
 
 </details>
 
+<details>
+<summary> 3주차 </summary>
+    
+- [11.9 스크럼](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/11월-9일-(화)-스크럼)
+
+</details>
+
 ### 회고
 - [1주차](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 - [2주차](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/2주차-회고)
