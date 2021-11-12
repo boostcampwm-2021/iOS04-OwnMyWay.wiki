@@ -10,4 +10,4 @@
 - target: iOS 13+
 
 ### 의존성 관리 툴: Swift Package Manager
-- 사용 라이브러리 : Swiftlint, Alamofire(미확정), Kingfisher(미확정)
+- 사용 라이브러리 : Swiftlint, Kingfisher, FSCalendar
