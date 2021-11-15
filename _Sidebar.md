@@ -71,6 +71,13 @@
 
 </details>
 
+<details>
+<summary> 3주차 </summary>
+
+- [11.8 스프린트 회의](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/4주차-스프린트-계획-회의)
+
+</details>
+
 ### 멘토링
 - [10.28 멘토링](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/10월-28일-(목)-멘토링)
 - [11.03 멘토링](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/11월-3일-(수)-멘토링)
