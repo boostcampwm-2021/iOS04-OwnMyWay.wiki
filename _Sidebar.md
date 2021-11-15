@@ -72,9 +72,9 @@
 </details>
 
 <details>
-<summary> 3주차 </summary>
+<summary> 4주차 </summary>
 
-- [11.8 스프린트 회의](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/4주차-스프린트-계획-회의)
+- [11.15 스프린트 회의](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/4주차-스프린트-계획-회의)
 
 </details>
 
