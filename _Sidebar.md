@@ -42,6 +42,13 @@
 
 </details>
 
+<details>
+<summary> 4주차 </summary>
+
+- [11.16 스크럼](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/11월-16일-(화)-스크럼)
+
+</details>
+
 ### 회고
 - [1주차](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 - [2주차](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/2주차-회고)
@@ -88,4 +95,4 @@
 - [MapKit 라이브러리](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/%5BS004%5D-MapKit-발표)
 
 ### 트러블슈팅
-- [총](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/트러블슈팅🚀)
+- [총 정리](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/트러블슈팅🚀)
