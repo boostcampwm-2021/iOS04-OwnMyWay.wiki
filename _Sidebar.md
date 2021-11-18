@@ -47,6 +47,7 @@
 
 - [11.16 스크럼](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/11월-16일-(화)-스크럼)
 - [11.17 스크럼](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/11월-17일-(수)-스크럼)
+- [11.18 스크럼](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/11월-18일-(목)-스크럼)
 
 </details>
 
