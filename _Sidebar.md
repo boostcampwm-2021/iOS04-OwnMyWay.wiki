@@ -55,6 +55,7 @@
 - [1주차](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 - [2주차](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/2주차-회고)
 - [3주차](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/3주차-회고)
+- [4주차](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/4주차-회고)
 
 ### 회의록
 
