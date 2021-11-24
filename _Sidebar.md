@@ -55,6 +55,7 @@
 <summary> 5주차 </summary>
 
 - [11.23 스크럼](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/11월-23일-(화)-스크럼)
+- [11.24 스크럼](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/11월-24일-(수)-스크럼)
 
 </details>
 
