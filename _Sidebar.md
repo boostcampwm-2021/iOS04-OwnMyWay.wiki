@@ -134,6 +134,10 @@
 - [MapKit 라이브러리](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/%5BS004%5D-MapKit-발표)
 
 ### 트러블슈팅
+
+<details>
+<summary> 더보기 </summary>
+
 - [CollectionView + Diffable & Compositional 사용 이유](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/CollectionView에서-DiffableDatasource와-CompositionalLayout을-사용한-이유%3F)
 - [App Target iOS13+ 인 이유](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/App-Target을-iOS13-이상으로-선택한-이유%3F)
 - [Storyboard를 채택한 이유](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/Storyboard를-채택한-이유는-무엇인가%3F)
@@ -148,3 +152,6 @@
 - [PHPicker를 이용해 이미지를 보여줄 때 이미지를 순서대로 표시하지 못하는 문제](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/PHPicker를-이용해-이미지를-보여줄-때-이미지를-순서대로-표시하지-못하는-문제)
 - [관광명소 검색화면에서 빠르게 스크롤 시 적합한 관광명소 이미지를 보여주지 못하는 문제](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/관광명소-검색화면에서-빠르게-스크롤-시-적합한-관광명소-이미지를-보여주지-못하는-문제)
 - [무한스크롤 캘린더 구현과 VoiceOver 적용시 문제](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/무한-Scroll-Calendar와-VoiceOver를-추가한-뒤의-문제점)
+
+</details>
+
