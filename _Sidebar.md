@@ -135,6 +135,19 @@
 
 ### 트러블슈팅
 - [총 정리](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/트러블슈팅🚀)
+
 - [CollectionView + Diffable & Compositional 사용 이유](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/CollectionView에서-Diffable,-Compositional을-사용한-이유%3F)
 - [App Target iOS13+ 인 이유](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/App-Target을-iOS13-이상으로-선택한-이유%3F)
 - [Storyboard를 채택한 이유](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/Storyboard를-채택한-이유는-무엇인가%3F)
+- [뒤로가기 버튼에 특정 액션을 넣으면 Swipe back이 되지 않는 문제](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/네비게이션-컨트롤러-관련-문제)
+- [메모리 누수 발생 문제](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/메모리-누수-발생-문제)
+- [맵뷰가 주기적으로 리프레쉬되는 문제](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/맵뷰가-리프레쉬되는-문제)
+- [UserLocation 화면을 빠져나와도 업데이트 해야하는 문제](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/UserLocation-업데이트-문제)
+- [Compositional Layout의 estimated가 정상 동작하지 않는 문제](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/Xib를-이용해-UICollectionViewCell을-적용했을-때-제대로-표시되지-않는-문제)
+- [Keyboard에 의해 TextField가 가려지는 문제](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/Keyboard에-의해-TextField가-가려지는-문제)
+- [사용자가 권한을 거절했을때 생길 수 있는 문제](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/사용자가-권한을-거절했을때-생길-수-있는-문제)
+- [에러 처리를 소홀히 했을때 생기는 문제](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/에러-처리를-소홀히-했을때-생기는-문제)
+- [이미지를 불러올때 프레임 드랍이 발생하는 문제](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/이미지를-불러올때-프레임-드랍이-발생하는-문제)
+- [MapView가 있는 ViewController에서 앱이 백그라운드로 나가면 앱 크래쉬가 발생하는 문제](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/MapView가-있는-ViewController에서-앱이-백그라운드로-나가면-앱-크래쉬가-발생하는-문제)
+- [PHPicker를 이용해 이미지를 보여줄 때 이미지를 순서대로 표시하지 못하는 문제](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/PHPicker를-이용해-이미지를-보여줄-때-이미지를-순서대로-표시하지-못하는-문제)
+- [관광명소 검색화면에서 빠르게 스크롤 시 적합한 관광명소 이미지를 보여주지 못하는 문제](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/관광명소-검색화면에서-빠르게-스크롤-시-적합한-관광명소-이미지를-보여주지-못하는-문제)
