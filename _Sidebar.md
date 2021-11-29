@@ -101,7 +101,15 @@
 <details>
 <summary> 5주차 </summary>
 
-- [11.15 스프린트 회의](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/5주차-스프린트-계획-회의)
+- [11.22 스프린트 회의](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/5주차-스프린트-계획-회의)
+
+</details>
+
+
+<details>
+<summary> 6주차 </summary>
+
+- [11.29 스프린트 회의](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/6주차-스프린트-계획-회의)
 
 </details>
 
