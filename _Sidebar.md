@@ -144,7 +144,6 @@
 - [Compositional Layout의 estimated가 정상 동작하지 않는 문제](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/Xib를-이용해-UICollectionViewCell을-적용했을-때-제대로-표시되지-않는-문제)
 - [Keyboard에 의해 TextField가 가려지는 문제](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/Keyboard에-의해-TextField가-가려지는-문제)
 - [사용자가 권한을 거절했을때 생길 수 있는 문제](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/사용자가-권한을-거절했을때-생길-수-있는-문제)
-- [에러 처리를 소홀히 했을때 생기는 문제](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/에러-처리를-소홀히-했을때-생기는-문제)
 - [이미지를 불러올때 프레임 드랍이 발생하는 문제](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/이미지를-불러올때-프레임-드랍이-발생하는-문제)
 - [MapView가 있는 ViewController에서 앱이 백그라운드로 나가면 앱 크래쉬가 발생하는 문제](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/MapView가-있는-ViewController에서-앱이-백그라운드로-나가면-앱-크래쉬가-발생하는-문제)
 - [PHPicker를 이용해 이미지를 보여줄 때 이미지를 순서대로 표시하지 못하는 문제](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/PHPicker를-이용해-이미지를-보여줄-때-이미지를-순서대로-표시하지-못하는-문제)
