@@ -10,7 +10,8 @@
 ## 해결
 ### #1
 - CollectionView안에 CollectionView가 존재하는 형태의 경우 애플에서 CompositionalLayout을 권장하고 있습니다.
-- Compositional Layout의 경우 Section별로 다른 높이, 형태를 주기 편하고 가로 스크롤이 가능한 Section을 간단히 생성할 수 있어 이를 채택하였습니다.
+- Compositional Layout의 경우 Section별로 다른 높이, 형태를 주기 편하고 Cell을 만드는 Item 값에 따라서 특정 멘트와 함께 Section의 높이를 변경시켜줘야 하는 등 다이나믹한 화면 구성이 간편해집니다. 
+- 또한 가로 스크롤이 가능한 Section을 간단히 생성할 수 있어 Compositional Layout을 채택하였습니다.
 ### #2
 - Diffable을 사용하게되면 배열을 기반으로 Snapshot을 만들어서 달라진 부분만을 손쉽게 파악하여 새롭게 CollectionView를 그릴 수 있게 됩니다.
 - 따라서 전체 Section을 리로드하지 않고 달라진 부분만을 보여줄 수 있어서 기존 방식에 비해 비용이 적다고 판단하여 DiffableDatasource를 사용하게 되었습니다.
