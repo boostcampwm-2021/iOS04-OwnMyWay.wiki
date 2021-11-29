@@ -1,6 +1,5 @@
-# Clean Architecture with MVVM+C
 
-💡 Clean Architecture 기반의 MVVM + C 패턴을 적용하였습니다.
+### 💡 Clean Architecture 기반의 MVVM + C 패턴을 적용하였습니다.
 
 ![Untitled_Diagram drawio](https://user-images.githubusercontent.com/78075226/143818580-1f4f9139-7781-49d9-b329-a0f2b917ccd3.png)
 
