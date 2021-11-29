@@ -1,8 +1,4 @@
 
-### ✈️ 유저가 이동한 경로를 추적하고 트래킹하기 위해 **CoreLocation**을 활용하였습니다. **CLLocationManager**를 상속받은 싱글톤 형태의 LocationManager class를 만들어 백그라운드나 다른 화면에 위치해있을때도 트래킹 기능이 정상 작동하도록 구현하였습니다.
-
-<br></br>
-
 > **CoreLocation**
 >
 >
