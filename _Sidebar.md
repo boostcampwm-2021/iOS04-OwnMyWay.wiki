@@ -134,7 +134,7 @@
 - [MapKit 라이브러리](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/%5BS004%5D-MapKit-발표)
 
 ### 트러블슈팅
-- [CollectionView + Diffable & Compositional 사용 이유](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/CollectionView에서-Diffable,-Compositional을-사용한-이유%3F)
+- [CollectionView + Diffable & Compositional 사용 이유](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/CollectionView에서-DiffableDatasource와-CompositionalLayout을-사용한-이유%3F)
 - [App Target iOS13+ 인 이유](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/App-Target을-iOS13-이상으로-선택한-이유%3F)
 - [Storyboard를 채택한 이유](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/Storyboard를-채택한-이유는-무엇인가%3F)
 - [뒤로가기 버튼에 특정 액션을 넣으면 Swipe back이 되지 않는 문제](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/네비게이션-컨트롤러-관련-문제)
