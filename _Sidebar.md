@@ -13,6 +13,15 @@
 - [기획서](https://www.icloud.com/keynote/0Xp6Zgu0dUOcHy3AG3g7U7EFw)
 - [커뮤니케이션 다이어그램](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/Communication-Diagram)
 
+### 기술 특장점
+
+- [Accessibility](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/Accessibility)
+- [Clean Architecture & MVVM+C](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/Clean-Architecture-with-MVVM-C)
+- [Combine](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/Combine)
+- [CoreData](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/CoreData)
+- [CoreLocation](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/CoreLocation)
+- [MapKit](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/MapKit)
+
 ### 데일리 스크럼
 
 <details>
