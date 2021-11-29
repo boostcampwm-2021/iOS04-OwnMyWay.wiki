@@ -147,3 +147,4 @@
 - [이미지를 불러올때 프레임 드랍이 발생하는 문제](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/이미지를-불러올때-프레임-드랍이-발생하는-문제)
 - [PHPicker를 이용해 이미지를 보여줄 때 이미지를 순서대로 표시하지 못하는 문제](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/PHPicker를-이용해-이미지를-보여줄-때-이미지를-순서대로-표시하지-못하는-문제)
 - [관광명소 검색화면에서 빠르게 스크롤 시 적합한 관광명소 이미지를 보여주지 못하는 문제](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/관광명소-검색화면에서-빠르게-스크롤-시-적합한-관광명소-이미지를-보여주지-못하는-문제)
+- [무한스크롤 캘린더 구현과 VoiceOver 적용시 문제](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/무한-Scroll-Calendar와-VoiceOver를-추가한-뒤의-문제점)
