@@ -1,5 +1,3 @@
-### 🔑  **OwnMyWay** 에서는 접근성을 높이기 위해 여러 기능들을 제공합니다.
-
 <br></br>
 
 > **Accessibility**
