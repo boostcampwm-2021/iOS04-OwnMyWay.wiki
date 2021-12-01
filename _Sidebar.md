@@ -136,6 +136,7 @@
 - [11.09 멘토링](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/11월-9일-(화)-멘토링)
 - [11.17 멘토링](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/11월-17일-(수)-멘토링)
 - [11.23 멘토링](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/11월-23일-(화)-멘토링)
+- [12.01 멘토링](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/12월-1일-(수)-멘토링)
 
 ### 기술 공유
 - [캘린더 라이브러리](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/%5BS047%5D-캘린더-라이브러리-발표)
