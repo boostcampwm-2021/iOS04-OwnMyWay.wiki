@@ -142,6 +142,7 @@
 ### 기술 공유
 - [캘린더 라이브러리](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/%5BS047%5D-캘린더-라이브러리-발표)
 - [MapKit 라이브러리](https://github.com/boostcampwm-2021/iOS04-OwnMyWay/wiki/%5BS004%5D-MapKit-발표)
+- [Combine을 활용한 에러처리](https://www.icloud.com/keynote/0z0xNLEbrVemB_PU2hGP1Ac_Q)
 
 ### 트러블슈팅
 
