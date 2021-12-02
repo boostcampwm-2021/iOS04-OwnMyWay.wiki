@@ -166,3 +166,9 @@
 
 </details>
 
+### 데모 영상
+- [Week 2](https://youtu.be/SDbelECRoyw)
+- [Week 3](https://youtu.be/U-Ug1BOPabw)
+- [Week 4](https://youtu.be/35zRsHA-qiM)
+- [Week 5](https://youtu.be/2ktTlD864nw)
+- [Week 6](https://youtu.be/v4oO3DVLkNg)
